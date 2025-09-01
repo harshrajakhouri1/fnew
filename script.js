@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("contactForm");
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    alert("Message sent! (This is a demo)");
+    alert("Message sent!");
     form.reset();
   });
 
@@ -65,4 +65,5 @@ document.addEventListener("DOMContentLoaded", () => {
       shootingStar.remove();
     }, 3000);
   }, 5000);
+
 });
